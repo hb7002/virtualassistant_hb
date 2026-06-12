@@ -1,5 +1,5 @@
 
-const apikey="AIzaSyA61bhlPNWVP5sKGWK6l6um4oSbB-OGk4I"
+const apikey="api_key"
 
 import { GoogleGenAI } from "@google/genai";
 
